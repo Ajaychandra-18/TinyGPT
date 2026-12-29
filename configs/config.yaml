@@ -1,0 +1,37 @@
+﻿# TinyGPT Configuration
+
+project:
+  name: TinyGPT
+  seed: 1337
+
+# Model architecture
+model:
+  vocab_size: null
+  block_size: 128
+  n_embd: 128
+  n_head: 4
+  n_layer: 4
+  dropout: 0.1
+  bias: false
+
+# Training settings
+training:
+  batch_size: 32
+  max_iters: 5000
+  eval_interval: 500
+  eval_iters: 100
+  learning_rate: 0.0003
+  weight_decay: 0.1
+  beta1: 0.9
+  beta2: 0.95
+  grad_clip: 1.0
+
+# Dataset settings
+data:
+  train_file: data/processed/train.txt
+  val_file: data/processed/val.txt
+
+# Hardware settings
+hardware:
+  device: auto
+  dtype: float32

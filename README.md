@@ -1,15 +1,13 @@
 ﻿
 # TinyGPT - Building a GPT from Scratch
 
-A decoder-only Transformer language model implemented using PyTorch, with a focus on understanding the core architecture, training process, and production-oriented ML engineering practices.
+A decoder-only Transformer language model implemented using PyTorch.
 
 ## Project Overview
 
-TinyGPT is an educational Generative AI project that aims to implement and train a miniature GPT-style language model from scratch.
+TinyGPT is an educational Generative AI project focused on implementing and training a miniature GPT-style language model from scratch.
 
-The project covers the complete lifecycle of a language model, from text tokenization and embedding generation to Transformer architecture, model training, evaluation, and autoregressive text generation.
-
-The model will be implemented using PyTorch, with individual architectural components developed and tested to understand how modern LLMs work internally.
+The project explores the internal architecture of Large Language Models, including tokenization, embeddings, self-attention, Transformer blocks, model training, evaluation, and autoregressive text generation.
 
 ## Objectives
 
@@ -25,11 +23,9 @@ The model will be implemented using PyTorch, with individual architectural compo
 
 ## Model Architecture
 
-The planned architecture consists of:
-
 1. Tokenizer
-2. Token Embedding
-3. Positional Embedding
+2. Token Embeddings
+3. Positional Embeddings
 4. Masked Multi-Head Self-Attention
 5. Feed-Forward Network
 6. Layer Normalization
@@ -45,13 +41,13 @@ The planned architecture consists of:
 | Python 3.12 | Programming language |
 | PyTorch | Deep learning framework |
 | CUDA | GPU acceleration |
-| NumPy | Supporting numerical operations |
+| NumPy | Numerical operations |
 | Matplotlib | Visualization |
 | Pandas | Dataset processing |
 | Hugging Face Tokenizers | Text tokenization |
 | Pytest | Automated testing |
 | Ruff | Code quality |
-| Git & GitHub | Version control |
+| Git and GitHub | Version control |
 | GitHub Actions | CI/CD |
 | MLflow | Experiment tracking |
 | FastAPI | Model inference API |
@@ -62,31 +58,33 @@ The planned architecture consists of:
 
 ```text
 TinyGPT/
-â”œâ”€â”€ data/
-â”‚   â”œâ”€â”€ raw/
-â”‚   â””â”€â”€ processed/
-â”œâ”€â”€ notebooks/
-â”œâ”€â”€ src/
-â”‚   â”œâ”€â”€ tokenizer/
-â”‚   â”œâ”€â”€ model/
-â”‚   â”œâ”€â”€ training/
-â”‚   â”œâ”€â”€ inference/
-â”‚   â””â”€â”€ utils/
-â”œâ”€â”€ tests/
-â”œâ”€â”€ configs/
-â”œâ”€â”€ checkpoints/
-â”œâ”€â”€ app/
-â”œâ”€â”€ .github/
-â”‚   â””â”€â”€ workflows/
-â”œâ”€â”€ requirements.txt
-â”œâ”€â”€ README.md
-â”œâ”€â”€ .gitignore
-â””â”€â”€ config.yaml
+|-- data/
+|   |-- raw/
+|   `-- processed/
+|-- notebooks/
+|-- src/
+|   |-- tokenizer/
+|   |-- model/
+|   |-- training/
+|   |-- inference/
+|   `-- utils/
+|-- tests/
+|-- configs/
+|   `-- config.yaml
+|-- checkpoints/
+|-- app/
+|-- .github/
+|   `-- workflows/
+|-- requirements.txt
+|-- README.md
+`-- .gitignore
 ```
 
 ## Development Roadmap
 
-- [ ] Environment setup
+- [x] Development environment setup
+- [x] PyTorch and CUDA installation
+- [x] GPU verification
 - [ ] Dataset preparation and tokenization
 - [ ] Token and positional embeddings
 - [ ] Attention mechanism
@@ -109,15 +107,44 @@ TinyGPT/
 - CUDA runtime: 13.0
 - GPU: NVIDIA GeForce RTX 3050 Laptop GPU (6GB)
 
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Ajaychandra-18/TinyGPT.git
+cd TinyGPT
+```
+
+Create a virtual environment:
+
+```bash
+python -m venv .venv
+```
+
+Activate on Windows PowerShell:
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Install supporting dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Install PyTorch with compatible CUDA support using the official installation selector:
+
+https://pytorch.org/get-started/locally/
+
 ## Project Status
 
-**Current stage:** Development environment setup completed.
+Current stage: Development environment setup completed.
 
-Core model implementation is planned and will be developed incrementally.
+Model architecture implementation and training are planned development tasks.
 
 ## Learning Goals
-
-This project aims to develop practical knowledge of:
 
 - Deep Learning
 - Generative AI
@@ -130,4 +157,3 @@ This project aims to develop practical knowledge of:
 ---
 
 Built as a hands-on learning project in Generative AI and Machine Learning.
-
